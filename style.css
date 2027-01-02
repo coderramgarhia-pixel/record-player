@@ -1,0 +1,60 @@
+@font-face { font-family: Bricolage; src: url(bricolage.woff2) format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; font-display: swap; }
+:root { --ink: #1c1709; --gold: #e3b04b; --lilac: #eee3ec; --rose: #eddbdf; --stone: #e9e3e0; --paper: #f8f8f8; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font: 400 1.125rem/1.55 Bricolage, system-ui, sans-serif; color: var(--ink); background: var(--gold); }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+img, video { display: block; width: 100%; height: auto; }
+h1, h2 { font-stretch: 75%; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(3.1rem, 8.2vw, 7rem); line-height: .9; }
+h2 { font-size: clamp(2.3rem, 5vw, 4rem); line-height: .96; }
+h3 { font-size: 1.125rem; font-weight: 700; }
+p { max-width: 34em; }
+.wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+.top { display: flex; justify-content: space-between; padding-block: 1.4rem; font-weight: 600; }
+.top a { text-decoration: none; }
+.top a:hover { text-decoration: underline; }
+.hero, .song { display: grid; gap: 2.5rem; align-items: center; }
+.hero { padding-block: 1.5rem 5rem; }
+.copy { display: grid; gap: 1.4rem; justify-items: start; }
+.lead { font-size: 1.3rem; line-height: 1.45; }
+.button { display: inline-block; padding: 1rem 1.9rem; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 600; font-size: 1.2rem; text-decoration: none; transition: transform .15s ease-out; }
+.button:active { transform: scale(.97); }
+.small { font-size: 1rem; }
+.phone { position: relative; width: min(19rem, 82%); margin-inline: auto; }
+.phone video { border-radius: 2.4rem; border: 9px solid #17171a; background: var(--lilac); }
+.phone button { position: absolute; right: 1.5rem; top: 1.5rem; padding: .45rem .9rem; border: 0; border-radius: 99px; background: #0001; color: var(--ink); font: 600 .9rem Bricolage, sans-serif; cursor: pointer; }
+/* each band has the background colour of its own screenshot, so the screen has no edge */
+.band { background: var(--c); overflow: hidden; }
+.song { padding-block: 4.5rem; }
+.song img { width: min(20rem, 88%); margin-inline: auto; }
+.points { display: grid; gap: 1.2rem; padding: 0; list-style: none; max-width: 34em; }
+.install { padding-block: 5rem; display: grid; gap: 2rem; }
+.install ol { display: grid; gap: 1.5rem; padding-left: 1.3em; }
+.install li::marker { font-weight: 800; }
+.faq { padding-block: 5rem; display: grid; gap: 2.5rem; }
+.faq div { display: grid; gap: 2rem; }
+.faq h3 { margin-bottom: .3rem; }
+footer { background: var(--ink); color: #f5ead2; padding-block: 2.5rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .8rem 1.8rem; }
+@media (min-width: 52rem) {
+  .hero { grid-template-columns: 1.35fr 1fr; }
+  .song { grid-template-columns: 1fr 1fr; gap: 5rem; padding-block: 3rem; }
+  .song.flip img { order: -1; }
+  .install ol { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+  .faq div { grid-template-columns: 1fr 1fr; gap: 2.5rem 5rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
+.page { padding-block: 1.5rem 5rem; display: grid; gap: 2.2rem; }
+.page h1 { font-size: clamp(2.7rem, 6.5vw, 5.4rem); max-width: 13em; }
+.page h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); margin-bottom: .6rem; }
+.page p + p { margin-top: .8rem; }
+.scroll { overflow-x: auto; background: var(--paper); border-radius: 1.2rem; }
+table { border-collapse: collapse; width: 100%; min-width: 46rem; font-size: 1rem; line-height: 1.4; }
+caption { text-align: left; padding: 1.1rem 1.2rem .3rem; font-weight: 700; }
+th, td { text-align: left; vertical-align: top; padding: .8rem 1.2rem; }
+tbody tr { border-top: 1px solid #0002; }
+.ours { background: var(--rose); }
+.needs { display: grid; gap: 2.2rem; }
+@media (min-width: 52rem) { .needs { grid-template-columns: 1fr 1fr; gap: 3rem 5rem; } }
