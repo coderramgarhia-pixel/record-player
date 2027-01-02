@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record Player: Offline Vinyl MP3 Music Player for Android</title>
+<meta name="description" content="Free offline music player for Android. Plays your own MP3, M4A and FLAC files on a spinning vinyl record. No ads, no account, no internet needed.">
+<link rel="canonical" href="https://coderramgarhia-pixel.github.io/record-player/">
+<link rel="icon" type="image/png" sizes="192x192" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#e3b04b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Record Player">
+<meta property="og:title" content="Record Player: offline music player for Android">
+<meta property="og:description" content="Plays your own MP3s on a spinning vinyl record. Free, no ads, no account.">
+<meta property="og:url" content="https://coderramgarhia-pixel.github.io/record-player/">
+<meta property="og:image" content="https://coderramgarhia-pixel.github.io/record-player/pictures/banner.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Record Player on two phones: a record sliding out of its album cover, and the song library">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Record Player",
+  "alternateName": "Record Player: offline music player",
+  "description": "Free offline music player and MP3 player for Android that plays your own songs on a spinning vinyl record.",
+  "url": "https://coderramgarhia-pixel.github.io/record-player/",
+  "image": "https://coderramgarhia-pixel.github.io/record-player/icon.png",
+  "screenshot": [
+    "https://coderramgarhia-pixel.github.io/record-player/pictures/player_red.webp",
+    "https://coderramgarhia-pixel.github.io/record-player/pictures/library.webp",
+    "https://coderramgarhia-pixel.github.io/record-player/pictures/upnext.webp"
+  ],
+  "operatingSystem": "Android 7.0 or later",
+  "applicationCategory": "MultimediaApplication",
+  "softwareVersion": "1.0.0",
+  "fileSize": "36 MB",
+  "datePublished": "2027-01-01",
+  "downloadUrl": "https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "sameAs": ["https://github.com/coderramgarhia-pixel/record-player"]
+}
+</script>
+<style>
+@font-face { font-family: Bricolage; src: url(bricolage.woff2) format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; font-display: swap; }
+:root { --ink: #1c1709; --gold: #e3b04b; --lilac: #eee3ec; --rose: #eddbdf; --stone: #e9e3e0; --paper: #f8f8f8; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font: 400 1.125rem/1.55 Bricolage, system-ui, sans-serif; color: var(--ink); background: var(--gold); }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+img, video { display: block; width: 100%; height: auto; }
+h1, h2 { font-stretch: 75%; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(3.1rem, 8.2vw, 7rem); line-height: .9; }
+h2 { font-size: clamp(2.3rem, 5vw, 4rem); line-height: .96; }
+h3 { font-size: 1.125rem; font-weight: 700; }
+p { max-width: 34em; }
+.wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
+.top { display: flex; justify-content: space-between; padding-block: 1.4rem; font-weight: 600; }
+.top a { text-decoration: none; }
+.top a:hover { text-decoration: underline; }
+.hero, .song { display: grid; gap: 2.5rem; align-items: center; }
+.hero { padding-block: 1.5rem 5rem; }
+.copy { display: grid; gap: 1.4rem; justify-items: start; }
+.lead { font-size: 1.3rem; line-height: 1.45; }
+.button { display: inline-block; padding: 1rem 1.9rem; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 600; font-size: 1.2rem; text-decoration: none; transition: transform .15s ease-out; }
+.button:active { transform: scale(.97); }
+.small { font-size: 1rem; }
+.phone { position: relative; width: min(19rem, 82%); margin-inline: auto; }
+.phone video { border-radius: 2.4rem; border: 9px solid #17171a; background: var(--lilac); }
+.phone button { position: absolute; right: 1.5rem; top: 1.5rem; padding: .45rem .9rem; border: 0; border-radius: 99px; background: #0001; color: var(--ink); font: 600 .9rem Bricolage, sans-serif; cursor: pointer; }
+/* each band has the background colour of its own screenshot, so the screen has no edge */
+.band { background: var(--c); overflow: hidden; }
+.song { padding-block: 4.5rem; }
+.song img { width: min(20rem, 88%); margin-inline: auto; }
+.points { display: grid; gap: 1.2rem; padding: 0; list-style: none; max-width: 34em; }
+.install { padding-block: 5rem; display: grid; gap: 2rem; }
+.install ol { display: grid; gap: 1.5rem; padding-left: 1.3em; }
+.install li::marker { font-weight: 800; }
+.faq { padding-block: 5rem; display: grid; gap: 2.5rem; }
+.faq div { display: grid; gap: 2rem; }
+.faq h3 { margin-bottom: .3rem; }
+footer { background: var(--ink); color: #f5ead2; padding-block: 2.5rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .8rem 1.8rem; }
+@media (min-width: 52rem) {
+  .hero { grid-template-columns: 1.35fr 1fr; }
+  .song { grid-template-columns: 1fr 1fr; gap: 5rem; padding-block: 3rem; }
+  .song.flip img { order: -1; }
+  .install ol { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+  .faq div { grid-template-columns: 1fr 1fr; gap: 2.5rem 5rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <span>Record Player</span>
+  <a href="#install">How to install</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="copy">
+    <h1>The offline music player that spins your MP3s</h1>
+    <p class="lead">Record Player is a free MP3 player for Android. Press play and the record slides out of its cover and turns. It plays the songs you already own, without internet, ads or an account.</p>
+    <a class="button" href="https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk">Download for Android</a>
+    <p class="small">Free APK, 36 MB, for Android 7 or newer</p>
+  </div>
+  <div class="phone">
+    <video id="v" width="720" height="1560" poster="pictures/player.webp" muted loop playsinline preload="metadata" aria-label="A song starts in Record Player: the vinyl record slides out of the album cover and spins"><source src="pictures/record-player.mp4" type="video/mp4"></video>
+    <button id="b" type="button">Play</button>
+  </div>
+</section>
+
+<section class="band" style="--c: var(--rose)">
+  <div class="wrap song">
+    <div class="copy">
+      <h2>A vinyl music player for your own songs</h2>
+      <p>Every song gets its own record, with the album cover as the label. The whole screen takes its colour from that cover, as this page does here.</p>
+      <p>Below it is the real waveform of the song. Drag along it to jump to the part you like. Play, pause and skip also work from the lock screen and the notification.</p>
+    </div>
+    <img src="pictures/player_red.webp" width="540" height="1170" loading="lazy" alt="Vinyl music player screen on Android: a record half out of a red album cover, with the song's waveform and play controls">
+  </div>
+</section>
+
+<section class="band" style="--c: var(--paper)">
+  <div class="wrap song flip">
+    <div class="copy">
+      <h2>An MP3 player with no ads and nothing to sign up for</h2>
+      <ul class="points">
+        <li><h3>Works without internet</h3>The app does not ask Android for internet permission, so your music and your listening stay on your phone.</li>
+        <li><h3>Plays the files you have</h3>MP3, M4A, FLAC and the other audio formats your phone supports.</li>
+        <li><h3>Finds songs despite typos</h3>Search forgives spelling. You can also browse by artist, playlist, newest or most played.</li>
+        <li><h3>Cleans up names</h3>Downloaded files often have long, messy names. The app works out the song and artist, and you can edit both.</li>
+      </ul>
+    </div>
+    <img src="pictures/library.webp" width="540" height="1170" loading="lazy" alt="Offline music library on Android with playlists, artists and a list of songs sorted A to Z">
+  </div>
+</section>
+
+<section class="band" style="--c: var(--stone)">
+  <div class="wrap song">
+    <div class="copy">
+      <h2>Line up the next song with a swipe</h2>
+      <p>Swipe a song right to play it next. Swipe left to remove it, and tap Undo if you didn't mean to. Drag songs in the Up next list to change their order, or shuffle everything.</p>
+    </div>
+    <img src="pictures/upnext.webp" width="540" height="1170" loading="lazy" alt="Up next queue in the Record Player music app, with songs that can be dragged into a new order">
+  </div>
+</section>
+
+<section class="wrap install" id="install">
+  <h2>Install it in three steps</h2>
+  <ol>
+    <li><h3>Download the APK</h3>Open this page on your phone, tap Download for Android, then open the file.</li>
+    <li><h3>Allow the install</h3>Android asks whether your browser may install apps. Play Protect may warn you too, because the app is not from the Play Store.</li>
+    <li><h3>Add your songs</h3>Open Record Player, tap + in the Library and pick your music files.</li>
+  </ol>
+  <div><a class="button" href="https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk">Download for Android</a></div>
+</section>
+
+<section class="band" style="--c: var(--lilac)">
+  <div class="wrap faq">
+    <h2>Questions</h2>
+    <div>
+      <section><h3>Can it play music without Wi-Fi or mobile data?</h3><p>Yes, always. Your songs are stored on the phone and the app never goes online.</p></section>
+      <section><h3>Does it download songs?</h3><p>No. It plays music files that are already on your phone. It is not a streaming or download app.</p></section>
+      <section><h3>Is it really free?</h3><p>Yes. There are no ads, no paid version and no account.</p></section>
+      <section><h3>Is it on Google Play or the iPhone?</h3><p>Not now. It is for Android only, and you install it from the APK on this page.</p></section>
+      <section><h3>Does it need a real turntable?</h3><p>No. The record is an animation on your screen. The sound comes from your own music files.</p></section>
+      <section><h3>How much space does it take?</h3><p>The download is 36 MB. Songs are copied into the app, so each one you add takes its space a second time.</p></section>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="https://github.com/coderramgarhia-pixel/record-player">Record Player on GitHub</a>
+    <a href="https://github.com/coderramgarhia-pixel/record-player/issues">Report a problem</a>
+    <a href="https://dev.to/gamerramgarhia/a-flutter-music-player-where-the-record-slides-out-of-its-cover-and-spins-59of">How it was made</a>
+    <a href="https://youtube.com/shorts/5vN8HX7sKG8">Watch the video</a>
+    <a href="https://github.com/coderramgarhia-pixel/record-player/blob/main/CREDITS.md">Picture credits</a>
+  </div>
+</footer>
+<script>
+const v = document.getElementById('v'), b = document.getElementById('b');
+v.onplay = v.onpause = () => b.textContent = v.paused ? 'Play' : 'Pause';
+b.onclick = () => v.paused ? v.play() : v.pause();
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {});
+</script>
+</body>
+</html>
