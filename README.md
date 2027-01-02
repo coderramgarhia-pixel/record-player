@@ -4,7 +4,7 @@
 
 A free offline music player for the MP3s you already own. Press play and the record slides out of its cover and spins, like a small turntable on your phone.
 
-**Website:** https://coderramgarhia-pixel.github.io/record-player/ · [Compare 9 vinyl music players for Android](https://coderramgarhia-pixel.github.io/record-player/vinyl-music-players-android/)
+**Website:** https://coderramgarhia-pixel.github.io/record-player/ · [Play your MP3s in the browser](https://coderramgarhia-pixel.github.io/record-player/player/) · [Compare 9 vinyl music players for Android](https://coderramgarhia-pixel.github.io/record-player/vinyl-music-players-android/)
 
 ### [⬇ Download for Android](https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk)
 

@@ -13,6 +13,7 @@ h3 { font-size: 1.125rem; font-weight: 700; }
 p { max-width: 34em; }
 .wrap { width: min(70rem, 100% - 2.5rem); margin-inline: auto; }
 .top { display: flex; justify-content: space-between; padding-block: 1.4rem; font-weight: 600; }
+.top nav { display: flex; gap: 1.4rem; }
 .top a { text-decoration: none; }
 .top a:hover { text-decoration: underline; }
 .hero, .song { display: grid; gap: 2.5rem; align-items: center; }

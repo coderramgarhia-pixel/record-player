@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Record Player: Offline Music Player",
+  "short_name": "Record Player",
+  "description": "Plays your own MP3, M4A and FLAC files on a spinning vinyl record. Works offline, no ads, no account.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F8F8",
+  "theme_color": "#F7F8F8",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    { "src": "../icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

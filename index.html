@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Record Player App for Android: Offline Vinyl MP3 Music Player</title>
-<meta name="description" content="Free offline music player app for Android. Plays your own MP3, M4A and FLAC files on a spinning vinyl record. No ads, no login, no internet needed.">
+<title>Offline Music Player: Free MP3 Music Player | Record Player</title>
+<meta name="description" content="Free offline music player for your own MP3, M4A and FLAC files. Get the Android app or play them in your browser. No ads, no login, no internet needed.">
 <link rel="canonical" href="https://coderramgarhia-pixel.github.io/record-player/">
 <link rel="icon" type="image/png" sizes="192x192" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#e3b04b">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Record Player">
-<meta property="og:title" content="Record Player: offline music player for Android">
+<meta property="og:title" content="Record Player: free offline music player">
 <meta property="og:description" content="Plays your own MP3s on a spinning vinyl record. Free, no ads, no account.">
 <meta property="og:url" content="https://coderramgarhia-pixel.github.io/record-player/">
 <meta property="og:image" content="https://coderramgarhia-pixel.github.io/record-player/pictures/banner.jpg">
@@ -23,26 +23,31 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Record Player",
-  "alternateName": "Record Player: offline music player",
-  "description": "Free offline music player and MP3 player for Android that plays your own songs on a spinning vinyl record.",
-  "url": "https://coderramgarhia-pixel.github.io/record-player/",
-  "image": "https://coderramgarhia-pixel.github.io/record-player/icon.png",
-  "screenshot": [
-    "https://coderramgarhia-pixel.github.io/record-player/pictures/player_red.webp",
-    "https://coderramgarhia-pixel.github.io/record-player/pictures/library.webp",
-    "https://coderramgarhia-pixel.github.io/record-player/pictures/upnext.webp"
-  ],
-  "operatingSystem": "Android 7.0 or later",
-  "applicationCategory": "MultimediaApplication",
-  "softwareVersion": "1.0.0",
-  "fileSize": "36 MB",
-  "datePublished": "2027-01-01",
-  "downloadUrl": "https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk",
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "sameAs": ["https://github.com/coderramgarhia-pixel/record-player"]
+  "@graph": [
+    { "@type": "WebSite", "name": "Record Player", "url": "https://coderramgarhia-pixel.github.io/record-player/" },
+    {
+      "@type": "MobileApplication",
+      "name": "Record Player",
+      "alternateName": "Record Player: offline music player",
+      "description": "Free offline music player and MP3 player for Android that plays your own songs on a spinning vinyl record.",
+      "url": "https://coderramgarhia-pixel.github.io/record-player/",
+      "image": "https://coderramgarhia-pixel.github.io/record-player/icon.png",
+      "screenshot": [
+        "https://coderramgarhia-pixel.github.io/record-player/pictures/player_red.webp",
+        "https://coderramgarhia-pixel.github.io/record-player/pictures/library.webp",
+        "https://coderramgarhia-pixel.github.io/record-player/pictures/upnext.webp"
+      ],
+      "operatingSystem": "Android 7.0 or later",
+      "applicationCategory": "MultimediaApplication",
+      "softwareVersion": "1.0.0",
+      "fileSize": "36 MB",
+      "datePublished": "2027-01-01",
+      "downloadUrl": "https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "sameAs": ["https://github.com/coderramgarhia-pixel/record-player"]
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="style.css">
@@ -50,16 +55,16 @@
 <body>
 <header class="wrap top">
   <span>Record Player</span>
-  <a href="#install">How to install</a>
+  <nav><a href="player/">Web player</a> <a href="#install">Install</a></nav>
 </header>
 
 <main>
 <section class="wrap hero">
   <div class="copy">
     <h1>The offline music player that spins your MP3s</h1>
-    <p class="lead">Record Player is a free MP3 player app for Android. Press play and the record slides out of its cover and turns. It plays the songs you already own, without internet, ads or an account.</p>
+    <p class="lead">Record Player is a free offline music player for the MP3s you already own. Press play and the record slides out of its cover and turns. It needs no internet, no account, and has no ads.</p>
     <a class="button" href="https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk">Download for Android</a>
-    <p class="small">Free APK, 36 MB, for Android 7 or newer</p>
+    <p class="small">Free APK, 36 MB, for Android 7 or newer. On a computer, <a href="player/">play your music in the browser</a>.</p>
   </div>
   <div class="phone">
     <video id="v" width="720" height="1560" poster="pictures/player.webp" muted loop playsinline preload="metadata" aria-label="A song starts in Record Player: the vinyl record slides out of the album cover and spins"><source src="pictures/record-player.mp4" type="video/mp4"></video>
@@ -117,10 +122,12 @@
   <div class="wrap faq">
     <h2>Questions</h2>
     <div>
+      <section><h3>What is an offline music player?</h3><p>An app that plays music files saved on your own device, instead of streaming them. It works on a plane, underground or with mobile data switched off.</p></section>
+      <section><h3>Is there an offline music player for PC?</h3><p>Yes. Open the <a href="player/">music player in your browser</a> on Windows, Mac or Linux and add your files. After the first visit it works without internet too.</p></section>
       <section><h3>Can it play music without Wi-Fi or mobile data?</h3><p>Yes, always. Your songs are stored on the phone and the app never goes online.</p></section>
       <section><h3>Does it download songs?</h3><p>No. It plays music files that are already on your phone. It is not a streaming or download app.</p></section>
       <section><h3>Is it really free?</h3><p>Yes. There are no ads, no paid version and no account.</p></section>
-      <section><h3>Is it on Google Play or the iPhone?</h3><p>Not now. It is for Android only, and you install it from the APK on this page.</p></section>
+      <section><h3>Is it on Google Play or the iPhone?</h3><p>Not now. The app is for Android only, and you install it from the APK on this page.</p></section>
       <section><h3>Does it need a real turntable?</h3><p>No. The record is an animation on your screen. The sound comes from your own music files.</p></section>
       <section><h3>How much space does it take?</h3><p>The download is 36 MB. Songs are copied into the app, so each one you add takes its space a second time.</p></section>
     </div>
@@ -130,6 +137,7 @@
 
 <footer>
   <div class="wrap">
+    <a href="player/">Online music player for your MP3s</a>
     <a href="vinyl-music-players-android/">Compare vinyl music players for Android</a>
     <a href="https://github.com/coderramgarhia-pixel/record-player">Record Player on GitHub</a>
     <a href="https://github.com/coderramgarhia-pixel/record-player/issues">Report a problem</a>
