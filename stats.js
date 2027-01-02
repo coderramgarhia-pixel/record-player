@@ -1,6 +1,6 @@
 // Visit counters. GoatCounter uses no cookies and always runs. Google Analytics sets cookies, so it waits for a yes.
 (() => {
-  const GOAT = '', GA = 'G-0XTTYLN32C', KEY = 'record-player-stats';
+  const GOAT = 'recordplayer', GA = 'G-0XTTYLN32C', KEY = 'record-player-stats';
   const load = (src, data = {}) => {
     const s = Object.assign(document.createElement('script'), { src, async: true });
     Object.assign(s.dataset, data);
