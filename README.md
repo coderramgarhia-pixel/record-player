@@ -1,10 +1,10 @@
 ![Record Player, an offline vinyl music player for Android](pictures/banner.jpg)
 
-# Record Player: offline music player for Android
+# Record Player: spinning vinyl music player for Android
 
-A free MP3 player and vinyl music player for the songs you already own. Press play and the record slides out of its cover and spins.
+A free offline music player for the MP3s you already own. Press play and the record slides out of its cover and spins, like a small turntable on your phone.
 
-**Website:** https://coderramgarhia-pixel.github.io/record-player/
+**Website:** https://coderramgarhia-pixel.github.io/record-player/ · [Compare 9 vinyl music players for Android](https://coderramgarhia-pixel.github.io/record-player/vinyl-music-players-android/)
 
 ### [⬇ Download for Android](https://github.com/coderramgarhia-pixel/record-player/releases/latest/download/RecordPlayer.apk)
 
